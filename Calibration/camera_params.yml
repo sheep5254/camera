@@ -1,0 +1,20 @@
+%YAML:1.0
+---
+image_width: 720
+image_height: 540
+camera_matrix: !!opencv-matrix
+   rows: 3
+   cols: 3
+   dt: d
+   data: [ 2074.2558735085131, 0., 467.32028953841376, 0.,
+       2067.402759616582, 430.34157145535062, 0., 0., 1. ]
+distortion_coefficients: !!opencv-matrix
+   rows: 1
+   cols: 5
+   dt: d
+   data: [ -0.38487626574853256, 17.709025278293758,
+       -0.0089205252051201903, -0.08637449646971071, -117.83637478273636 ]
+reprojection_error: 0.77185405515242012
+valid_images: 12
+board_width: 6
+board_height: 8

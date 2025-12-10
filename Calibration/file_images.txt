@@ -1,0 +1,12 @@
+/home/oconnor/CLion/CLionProjects/camera_calibration/Calibration/haikang2.2/1.jpg
+/home/oconnor/CLion/CLionProjects/camera_calibration/Calibration/haikang2.2/2.jpg
+/home/oconnor/CLion/CLionProjects/camera_calibration/Calibration/haikang2.2/3.jpg
+/home/oconnor/CLion/CLionProjects/camera_calibration/Calibration/haikang2.2/4.jpg
+/home/oconnor/CLion/CLionProjects/camera_calibration/Calibration/haikang2.2/5.jpg
+/home/oconnor/CLion/CLionProjects/camera_calibration/Calibration/haikang2.2/6.jpg
+/home/oconnor/CLion/CLionProjects/camera_calibration/Calibration/haikang2.2/7.jpg
+/home/oconnor/CLion/CLionProjects/camera_calibration/Calibration/haikang2.2/8.jpg
+/home/oconnor/CLion/CLionProjects/camera_calibration/Calibration/haikang2.2/9.jpg
+/home/oconnor/CLion/CLionProjects/camera_calibration/Calibration/haikang2.2/10.jpg
+/home/oconnor/CLion/CLionProjects/camera_calibration/Calibration/haikang2.2/11.jpg
+/home/oconnor/CLion/CLionProjects/camera_calibration/Calibration/haikang2.2/12.jpg
